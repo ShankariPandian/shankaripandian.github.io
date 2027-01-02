@@ -264,7 +264,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
         });
         var swiper = new Swiper(".arti-slidewrap", {
-          loop: false,
+          loop: true,
           slidesPerView: 1,
           slidesToShow: 1,
           spaceBetween: 24,
